@@ -1,0 +1,6 @@
+# =============================================================================
+# Production Dependencies
+# =============================================================================
+# Install with: pip install -r requirements.txt
+# For development dependencies, use: pip install -e ".[dev]"
+
